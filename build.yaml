@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        options:
+          # Generate copyWith, toString, ==, hashCode
+          copy_with: true
+          equal: true
+          from_json: true
+          to_json: true
