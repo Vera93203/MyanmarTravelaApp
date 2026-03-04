@@ -1,7 +1,7 @@
 class AppConstants {
   AppConstants._();
 
-  static const String baseUrl = 'http://localhost:3000/api';
+  static const String baseUrl = 'http://192.168.1.91:3000/api';
   static const String jwtKey = 'jwt_token';
   static const String langKey = 'app_language';
 
